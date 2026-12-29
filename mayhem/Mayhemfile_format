@@ -1,0 +1,11 @@
+project: savantenvs/ethereum-fe
+target: format
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/format/testsuite
+
+cmds:
+  - cmd: /mayhem/format
+    libfuzzer: true
+    timeout: 10
